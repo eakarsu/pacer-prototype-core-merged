@@ -9,10 +9,10 @@
     "pacer-core",
     "pacer-prototype-Core"
   ],
-  "featureCount": 429,
-  "candidateFeatureCount": 449,
-  "eliminatedSimilarFeatures": 20,
-  "evidenceCount": 568,
+  "featureCount": 424,
+  "candidateFeatureCount": 432,
+  "eliminatedSimilarFeatures": 8,
+  "evidenceCount": 549,
   "aiPageCount": 0,
   "sourceAIPageCount": 0,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
@@ -23,6 +23,6 @@
     "seededTables": 0,
     "seededRows": 0
   },
-  "visibleFeatureCount": 25,
+  "visibleFeatureCount": 8,
   "featureVisibilityMode": "source-backed-fallback"
 }
